@@ -1,0 +1,8 @@
+{
+  "id": "debug",
+  "name": "Debug Assistant",
+  "description": "Diagnose stack traces, runtime errors, and broken snippets.",
+  "route": "/debug",
+  "apiBase": "/api/debug",
+  "order": 1
+}
